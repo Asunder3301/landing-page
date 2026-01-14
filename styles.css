@@ -18,3 +18,75 @@ ul {
     gap: 15px;
     list-style-type: none;
 }
+
+.hero-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.left-section {
+    flex: 0 0 450px;
+    padding: 50px 0;
+}
+
+.right-section {
+    flex: 0 0 450px;
+    padding: 50px 0;
+}
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.block-container {
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+}
+
+.info-block {
+    max-width: 150px;
+}
+
+.block-image {
+    height: 150px;
+    width: 150px;
+}
+
+.quote-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 650px;
+}
+
+.author {
+    align-self: flex-end;
+}
+
+.sign-up-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign-up-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
